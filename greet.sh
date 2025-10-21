@@ -1,12 +1,16 @@
 #!/bin/bash
-# greet.sh - Greets the user by name
+# greet.sh - Greets the user by name, supporting full names with spaces
 # Author: Your Name
 
 if [ $# -gt 0 ]; then
-    echo "Welcome to the LINUX Research Lab, $*!"
+    name="$*"
 else
-    read -p "Please enter your name: " name
-    echo "Welcome to the LINUX Research Lab, $name!"
+    read -p "Please enter your full name: " name
 fi
+
+echo "------------------------------------------"
+echo "Welcome to the LINUX Research Lab, $name!"
+echo "------------------------------------------"
+
 
 
