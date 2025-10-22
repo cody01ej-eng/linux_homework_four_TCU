@@ -5,3 +5,9 @@ if [ -z "$N" ] || [ "$N" -le 0 ]; then
     exit 1
 fi
 
+while [ $N -gt 0 ]; do
+    echo "$N"
+    sleep 1
+    N=$((N - 1))
+done
+
