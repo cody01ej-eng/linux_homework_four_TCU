@@ -14,3 +14,18 @@ if [ ! -f "$filename" ]; then
     echo "Error! File '$filename' doesn't exist."
     exit 1
 fi
+
+#Counts the lines, words, and characters neatly.
+
+lines=$(wc -l < "$filename")
+words=$(wc -w < "$filename")
+chars=$(wc -m < "$filename")
+
+echo "------------------------------------"
+echo "File Report"
+echo "File: $filename"
+echo "------------------------------------"
+echo "Lines : $lines"
+echo "Words : $words"
+echo "Characters : $chars"
+echo "------------------------------------"
