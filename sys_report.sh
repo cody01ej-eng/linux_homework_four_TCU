@@ -16,3 +16,11 @@ echo
 echo "Memory Usage: "
 free -h
 echo
+
+echo "Disk Usage: "
+df -h --total | grep -E "Filesystem|total"
+
+echo "-----------------------------------"
+echo "End of report."
+echo "-----------------------------------"
+
