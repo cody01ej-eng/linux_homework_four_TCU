@@ -15,5 +15,9 @@ show_user() {
 	echo "---------------------------------------"
 }
 
-show_date
-show_user
+main() {
+	show_date
+	show_user
+}
+
+main
