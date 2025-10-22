@@ -9,3 +9,8 @@ if[ ! -n "$filename" ]; then
     echo "Error: No filename entered. Exiting."
     exit 1
 fi
+
+if [ ! -f "$filename" ]; then
+    echo "Error! File '$filename' doesn't exist."
+    exit 1
+fi
