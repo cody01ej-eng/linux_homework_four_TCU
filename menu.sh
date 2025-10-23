@@ -1,4 +1,4 @@
-while [ "$choice" -ne 4 ]; do
+while true; do
 	echo "--------------------------------------"
 	echo " LINUX Research Lab Menu"
 	echo "--------------------------------------"
@@ -11,25 +11,23 @@ while [ "$choice" -ne 4 ]; do
 
 	case $choice in
 		1)
-			echo
+			echo "Current date: "
 			date
-			echo
 			;;
 		2)
-         		echo
+         		echo "Current directory: "
 			pwd
-			echo
          		;;
     		3)
-         		echo
+         		echo "Logged-in Users: "
 			who
-			echo
          		;;
     		4)
          		echo "Exiting menu..."
+			break
          		;;
     		*)
          		echo "Invalid choice. Please enter a number 1-4."
          		;;
-	essac
+	esac
 done

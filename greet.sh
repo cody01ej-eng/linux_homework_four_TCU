@@ -1,7 +1,3 @@
-#!/bin/bash
-# greet.sh - Greets the user by name, supporting full names with spaces
-# Author: Your Name
-
 if [ $# -gt 0 ]; then
     name="$*"
 else
